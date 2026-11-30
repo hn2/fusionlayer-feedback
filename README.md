@@ -1,7 +1,7 @@
-# FusionLayer — Alpha Feedback
+# FusionLayer — Beta Feedback
 
 This repository is for bug reports and product feedback during the FusionLayer
-alpha. It contains no source code — it is an issue tracker only.
+beta. It contains no source code — it is an issue tracker only.
 
 **FusionLayer** (https://fusionlayer.app) is the 7-stage AI orchestration
 engine behind [Inkfold](https://inkfold.app): cross-model memory graph,
@@ -28,8 +28,10 @@ Open a new issue and choose the appropriate template. Please include:
 
 1. Steps to reproduce (exact request/command and mode used)
 2. Expected vs. actual behavior
-3. Environment (surface, CLI/API version, OS, model backend: BYOK / OpenRouter / Ollama)
+3. Environment (surface, version, OS, model backend: BYOK / OpenRouter / Ollama)
 4. Logs or screenshots, **after** checking they contain no private information
+
+State the version string shown by the client you used (for example `1.2.3-beta`).
 
 Do not post prompts, conversation content, personal data, API keys, access
 tokens, or security/privacy reports publicly. See [SECURITY.md](SECURITY.md)
