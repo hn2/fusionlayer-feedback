@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a bug found during the FusionLayer alpha
+about: Report a bug found during the FusionLayer beta
 title: ""
 labels: bug
 ---
@@ -30,6 +30,9 @@ labels: bug
 - [ ] Blocking
 - [ ] Major
 - [ ] Minor
+
+## Version (required)
+The app version string, for example `1.2.3-beta`:
 
 ## Environment
 - Surface: dashboard (`fusionlayer.app`) / REST API / `fl` CLI / coding-tool sync
